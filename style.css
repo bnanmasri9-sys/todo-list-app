@@ -1,0 +1,302 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #0e0d16;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.header {
+    background: #1b1b31;
+    border-bottom: 4px solid #ffc107;
+    padding: 22px 6%;
+    text-align: right;
+}
+
+.header h1 {
+    color: #ffc107;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.header p {
+    color: #999;
+    font-size: 13px;
+}
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 45px auto;
+    min-height: 650px;
+}
+
+.todo-app {
+    width: 100%;
+}
+
+.title-section {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.title-section h2 {
+    color: #ffc107;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.title-section p {
+    color: #777;
+    font-size: 15px;
+}
+
+.task-form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.task-form input {
+    flex: 1;
+    min-width: 0;
+    height: 58px;
+    background: #1b1b31;
+    border: 2px solid #393344;
+    border-radius: 12px;
+    padding: 0 18px;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+.task-form input:focus {
+    border-color: #ffc107;
+}
+
+.task-form input::placeholder {
+    color: #777;
+}
+
+.add-btn {
+    background: #ffc107;
+    color: #171717;
+    border: none;
+    border-radius: 12px;
+    padding: 0 25px;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.add-btn:hover {
+    background: #e5aa00;
+    transform: translateY(-2px);
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-btn {
+    background: #1b1b31;
+    color: #aaa;
+    border: 1px solid #393344;
+    padding: 9px 17px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    color: #ffc107;
+    border-color: #ffc107;
+    background: #292338;
+}
+
+.delete-btn {
+    background: #291720;
+    color: #ff5968;
+    border: 1px solid #49212e;
+    padding: 9px 17px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    background: #40202d;
+}
+
+.task-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #1b1b31;
+    border: 1px solid #302e42;
+    border-radius: 12px;
+    padding: 15px;
+    animation: appear 0.25s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.task-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #ffc107;
+    cursor: pointer;
+}
+
+.task-text {
+    flex: 1;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.task-item.completed .task-text {
+    color: #777;
+    text-decoration: line-through;
+}
+
+.delete-task {
+    background: transparent;
+    border: none;
+    color: #ff5968;
+    font-size: 19px;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.delete-task:hover {
+    color: #ff8791;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 50px 10px;
+    color: #666;
+}
+
+.empty-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+    color: #494653;
+}
+
+.empty-message p {
+    font-size: 15px;
+}
+
+.remaining {
+    text-align: center;
+    margin-top: 35px;
+    color: #888;
+    font-size: 15px;
+}
+
+.remaining span {
+    color: #ffc107;
+    font-weight: 800;
+}
+
+footer {
+    background: #090911;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 18px;
+    }
+
+    .header h1 {
+        font-size: 19px;
+    }
+
+    .container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .title-section h2 {
+        font-size: 29px;
+    }
+
+    .task-form {
+        flex-wrap: wrap;
+    }
+
+    .task-form input {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+
+    .add-btn {
+        width: 100%;
+        height: 48px;
+    }
+
+    .controls {
+        flex-wrap: wrap;
+    }
+
+    .filters {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .filter-btn {
+        flex: 1;
+        padding: 9px 5px;
+    }
+
+    .delete-btn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة مهامي | To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <h1>المهمة 01 - تطبيق قائمة المهام</h1>
+        <p>الأسبوع 09 — التعامل مع شجرة المستند (DOM) والأحداث (Events)</p>
+    </header>
+
+    <main class="container">
+
+        <section class="todo-app">
+
+            <div class="title-section">
+                <h2>قائمة مهامي</h2>
+                <p>كن منظماً ومنتجاً</p>
+            </div>
+
+            <form id="taskForm" class="task-form">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="ما المهمة التي تريد إنجازها؟"
+                    autocomplete="off"
+                >
+                <button type="submit" class="add-btn">إضافة</button>
+            </form>
+
+            <div class="controls">
+
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="active">النشطة</button>
+                    <button class="filter-btn" data-filter="completed">المكتملة</button>
+                </div>
+
+                <button id="deleteCompleted" class="delete-btn">
+                    حذف المكتملة
+                </button>
+
+            </div>
+
+            <ul id="taskList" class="task-list"></ul>
+
+            <div id="emptyMessage" class="empty-message">
+                <div class="empty-icon">☑</div>
+                <p>لا توجد مهام بعد، أضف مهمة من الأعلى!</p>
+            </div>
+
+            <div class="remaining">
+                المهام المتبقية: <span id="remainingCount">0</span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        جامعة الأقصى — كلية الإدارة — تصميم وإدارة مواقع الإنترنت 1
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
